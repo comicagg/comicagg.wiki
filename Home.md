@@ -1,5 +1,12 @@
 # Welcome to the comicagg wiki!
 
+# Comics
+
+A comics can be:
+ - Active: comic gets updated regularly.
+ - Ended: comic has ended. Does not get updates.
+ - Broken: does not work. Must be reconfigured by an admin.
+
 ## Use cases
 
 Comic related:
